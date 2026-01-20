@@ -1,0 +1,15 @@
+Software Developer:
+- Programming (Python, Java, JavaScript)
+- Data Structures
+- Git and Version Control
+
+Data Analyst:
+- Excel
+- SQL
+- Python
+- Data Visualization
+
+UI/UX Designer:
+- Design Thinking
+- Figma
+- User Research
